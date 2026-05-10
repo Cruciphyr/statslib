@@ -1,2 +1,2 @@
 # statslib
-A python code created  o do most common statistical test 
+A python code created  to do most common statistical test 
